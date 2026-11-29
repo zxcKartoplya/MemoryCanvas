@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#008577</color>
-    <color name="colorPrimaryDark">#00574B</color>
-    <color name="colorAccent">#D81B60</color>
+    <color name="memory_background">#121C35</color>
+    <color name="memory_text">#F8F4E9</color>
+    <color name="memory_muted">#C3CEE5</color>
+    <color name="memory_accent">#F2C97C</color>
+    <color name="card_open">#FFF5DF</color>
+    <color name="card_closed">#253459</color>
+    <color name="card_outline">#586D9B</color>
 </resources>

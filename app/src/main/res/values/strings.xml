@@ -1,3 +1,15 @@
 <resources>
-    <string name="app_name">MemoryCanvas</string>
+    <string name="app_name">Меморина</string>
+    <string name="progress">Найдено пар: %1$d из %2$d</string>
+    <string name="victory">Победа!</string>
+    <string name="victory_detail">Вы нашли все пары</string>
+    <string name="restart">Новая игра</string>
+    <string name="closed_card">Карта %1$d, закрыта</string>
+    <string name="open_card">Карта %1$d, %2$s</string>
+    <string name="face_sun">солнце</string>
+    <string name="face_moon">луна</string>
+    <string name="face_planet">планета</string>
+    <string name="face_rocket">ракета</string>
+    <string name="face_comet">комета</string>
+    <string name="face_satellite">спутник</string>
 </resources>
